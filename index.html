@@ -41,13 +41,15 @@
 <li>Hata iletisi ve hatanın oyun kodundaki yeri (dosya ve satır).</li>
 <li>Oyunun son günlük (log) satırları. Dosya yollarındaki bilgisayar kullanıcı adı gönderilmeden önce silinir.</li>
 <li>Oyun sürümü, demo olup olmadığı, işletim sistemi, Steam Deck olup olmadığı, oyun dili, grafik kalitesi.</li>
-<li>Hata anında oynanan sefer: kahraman, mod, tehlike seviyesi, dalga, iki oyunculu mu.</li>
-<li>Duraklatma menüsündeki <strong>Hata Bildir</strong> ile yazdığın metin (yalnız sen gönderirsen).</li>
+<li>Donanım: ekran kartı ve işlemci modeli, çekirdek sayısı, bellek miktarı (yuvarlanmış), ekran çözünürlüğü ve yenileme hızı.</li>
+<li>Hata anında oynanan sefer: kahraman, mod, tehlike seviyesi, dalga, iki oyunculu mu; hatadan önceki oyun olayları (ör. "dalga 7 başladı", "boss yenildi").</li>
+<li>Oturum durumu: oyunun ne zaman açıldığı, ne kadar açık kaldığı, düzgün kapanıp kapanmadığı ya da çöktüğü (hangi sürümün daha kararlı olduğunu görmek için).</li>
+<li>Duraklatma menüsündeki <strong>Hata Bildir</strong> ile yazdığın metin ve, kutuyu işaretli bırakırsan, duraklatmadan hemen önceki oyun ekranının görüntüsü (yalnız sen gönderirsen).</li>
 </ul>
 <p><strong>2. Anonim oyun verisi</strong> (izin verirsen)</p>
 <ul>
-<li>Oturum başı ve sonu: oturum süresi, oyun sürümü, dil, ekran çözünürlüğü, toplam sefer sayısı, açık kahraman sayısı.</li>
-<li>Her seferin sonunda: seçilen kahraman ve mod, tehlike seviyesi, ulaşılan dalga ve diyar, kazanıp kazanmadığın ya da yarıda bırakıp bırakmadığın, süre, leş sayısı, silahlar ve eşyalar, seviye atlarken sunulan ve seçilen kartlar, verilen ve alınan hasarın kaynakları, ölüm sebebi (hangi düşman).</li>
+<li>Oturum başı ve sonu: oturum süresi, oyunun açılış süresi, oyun sürümü, dil, donanım (yukarıdaki gibi), toplam sefer sayısı, açık kahraman sayısı.</li>
+<li>Her seferin sonunda: seçilen kahraman ve mod, tehlike seviyesi, ulaşılan dalga ve diyar, kazanıp kazanmadığın ya da yarıda bırakıp bırakmadığın, süre, leş sayısı, silahlar ve eşyalar, seviye atlarken sunulan ve seçilen kartlar, verilen ve alınan hasarın kaynakları, ölüm sebebi (hangi düşman), performans (ortalama ve en düşük kare hızı, takılma sayısı, grafik kalitesi).</li>
 </ul>
 <p><strong>Kimlik:</strong> Her iki katman da bilgisayarında rastgele üretilen bir <strong>kurulum kimliği</strong> kullanır (ör. <code>901dff25…</code>). Bu kimlik seni tanımlamaz ve Steam hesabına bağlı değildir. Kimliğini <strong>Ayarlar</strong> menüsünde görebilirsin.</p>
 <p><strong>IP adresi:</strong> Oyun IP adresini kendisi göndermez. Hizmet sağlayıcılar bağlantı sırasında IP adresini görür; oyun verisi hizmetinde (PostHog) IP adresleri saklanmadan silinecek şekilde ayarlıdır.</p>
@@ -103,13 +105,15 @@
 <li>The error message and its location in the game code (file and line).</li>
 <li>The last lines of the game log. Your computer user name is removed from file paths before sending.</li>
 <li>Game version, demo or full game, operating system, Steam Deck or not, game language, graphics quality.</li>
-<li>The run in progress when the error happened: hero, mode, danger level, wave, local co-op or not.</li>
-<li>Text you write with <strong>Report a Bug</strong> in the pause menu (only if you send it).</li>
+<li>Hardware: graphics card and processor model, core count, memory size (rounded), screen resolution and refresh rate.</li>
+<li>The run in progress when the error happened: hero, mode, danger level, wave, local co-op or not; the game events before the error (e.g. "wave 7 started", "boss defeated").</li>
+<li>Session status: when the game started, how long it ran, and whether it closed normally or crashed (to see which version is more stable).</li>
+<li>Text you write with <strong>Report a Bug</strong> in the pause menu and, if you leave the box checked, a screenshot of the game screen from just before you paused (only if you send it).</li>
 </ul>
 <p><strong>2. Anonymous gameplay data</strong> (if you allow it)</p>
 <ul>
-<li>Session start and end: session length, game version, language, screen resolution, total runs, number of unlocked heroes.</li>
-<li>At the end of each run: hero and mode, danger level, wave and region reached, whether you won, died or quit, duration, kill count, weapons and items, the cards offered and picked on level-up, damage dealt and taken by source, cause of death (which enemy).</li>
+<li>Session start and end: session length, game start-up time, game version, language, hardware (as above), total runs, number of unlocked heroes.</li>
+<li>At the end of each run: hero and mode, danger level, wave and region reached, whether you won, died or quit, duration, kill count, weapons and items, the cards offered and picked on level-up, damage dealt and taken by source, cause of death (which enemy), performance (average and lowest frame rate, stutter count, graphics quality).</li>
 </ul>
 <p><strong>Identifier:</strong> both use a random <strong>install ID</strong> generated on your computer (e.g. <code>901dff25…</code>). It does not identify you and is not linked to your Steam account. You can see it in <strong>Settings</strong>.</p>
 <p><strong>IP address:</strong> the Game does not send your IP address itself. The service providers see it while connecting; the gameplay data service (PostHog) is set to discard IP addresses without storing them.</p>
